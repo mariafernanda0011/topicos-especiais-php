@@ -1,15 +1,11 @@
 <?php
 
-    // Excluindo o cookie
-    setcookie(
-        'nome_usuario',
-        '',
-        time() - 3600,
-        '/'
-    );
+    session_start();
+    session_unset();
+    session_destroy();
 
     // Redirecionando para a tela de login
-    header('Location: login.html');
+    header('Location: ../view/login.php');
     exit;
 
 ?>

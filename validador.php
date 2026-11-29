@@ -45,7 +45,7 @@
     if(!$erro) {
 
         //Criptografando a senha
-        $senha_hash = md5($senha);
+        $senha_hash = hash('sha512', $senha);
 
         //Armazenando os valores em um array
         $valores_formularios = [
@@ -63,7 +63,7 @@
         setcookie(
             rawurlencode($nome),
             serialize($valores_formularios),
-            time() + 3600,
+            time() + 3600,    
             '/'
         );
 

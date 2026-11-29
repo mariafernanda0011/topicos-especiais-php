@@ -1,3 +1,3 @@
 <?php
-    include ("login.html");
+   include ("view/login.php");
 ?>
